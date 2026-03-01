@@ -1,0 +1,176 @@
+.add-expense-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding: 20px;
+    background: var(--bg-dark);
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.top-bar h2 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.amount-display-area {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.currency {
+    font-size: 40px;
+    color: var(--text-secondary);
+    margin-right: 8px;
+}
+
+.amount-val {
+    font-size: 64px;
+    font-weight: 700;
+}
+
+.amount-val.dim {
+    color: var(--text-secondary);
+}
+
+.input-section {
+    padding: 20px;
+    border-radius: 24px 24px 0 0;
+    margin: 0 -20px -20px;
+    /* Stretch to edges on sides and bottom */
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.cat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 0;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.cat-item.active {
+    background: var(--accent-teal);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(73, 198, 229, 0.4);
+}
+
+.cat-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cat-item span {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.form-group.row-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.note-input {
+    flex: 2;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 16px;
+    font-size: 15px;
+    transition: background 0.3s;
+}
+
+.note-input:focus {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.payment-select {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.05);
+    border: none;
+    border-radius: 12px;
+    padding: 16px 12px;
+    color: var(--text-primary);
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.payment-select option {
+    background: var(--bg-dark);
+    color: var(--text-primary);
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.key-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 16px 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text-primary);
+    transition: background 0.1s;
+}
+
+.key-btn:active {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.key-btn.delete {
+    color: var(--status-orange);
+    font-size: 20px;
+}
+
+.save-action-btn {
+    width: 100%;
+    padding: 18px;
+    background: var(--accent-teal);
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(73, 198, 229, 0.3);
+}
+
+.save-action-btn:hover:not(:disabled) {
+    background: var(--accent-teal-hover);
+    box-shadow: 0 4px 20px rgba(95, 211, 243, 0.4);
+    transform: translateY(-2px);
+}
+
+.save-action-btn:disabled {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-secondary);
+    box-shadow: none;
+}

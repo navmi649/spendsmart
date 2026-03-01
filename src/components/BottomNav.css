@@ -1,0 +1,85 @@
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 430px;
+    background: rgba(15, 32, 39, 0.85);
+    /* Matches var(--bg-dark) with opacity */
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    padding-bottom: env(safe-area-inset-bottom, 15px);
+    /* iOS max safe area */
+}
+
+.nav-items-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 70px;
+    padding: 0 10px;
+    position: relative;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    color: var(--text-secondary);
+    flex: 1;
+    transition: all 0.3s ease;
+    min-width: 60px;
+}
+
+.nav-item span {
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    color: var(--accent-teal);
+}
+
+.nav-item.active {
+    transform: translateY(-2px);
+}
+
+.nav-item.active svg {
+    filter: drop-shadow(0 0 8px rgba(73, 198, 229, 0.6));
+}
+
+.fab-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin-top: -35px;
+    /* Pull FAB up */
+}
+
+.fab-button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--accent-teal);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(73, 198, 229, 0.4);
+    transition: all 0.3s ease;
+    border: 4px solid var(--bg-dark);
+}
+
+.fab-button:hover,
+.fab-button.active {
+    background: var(--accent-teal-hover);
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(95, 211, 243, 0.6);
+    color: #fff;
+}
